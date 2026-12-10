@@ -1,2 +1,9 @@
-# Charlotte-Vance-basic-tier-link-in-bio-page
-Project: Charlotte VancA clean, minimalist link-in-bio webpage designed for a fictional author to showcase her book, newsletter, featured articles and professional enquiries.
+Project: Sweet Haven – Bakery Website
+
+Description: A responsive landing page for a fictional bakery, featuring a welcoming hero section, bakery information, product imagery and contact details.
+
+Technologies Used:
+
+- HTML5
+- CSS3
+- Font Awesome
