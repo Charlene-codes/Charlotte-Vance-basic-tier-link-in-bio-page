@@ -1,9 +1,8 @@
-Project: Sweet Haven – Bakery Website
+Project: Charlotte Vance – Author Link-in-Bio
 
-Description: A responsive landing page for a fictional bakery, featuring a welcoming hero section, bakery information, product imagery and contact details.
+Description: A clean, minimalist link-in-bio webpage designed for a fictional author to showcase her book, newsletter, featured articles and professional enquiries.
 
 Technologies Used:
 
 - HTML5
 - CSS3
-- Font Awesome
