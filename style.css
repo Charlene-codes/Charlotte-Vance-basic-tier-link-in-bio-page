@@ -1,0 +1,82 @@
+* {
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
+}
+
+body {
+  background-color:#FAF7F2;
+  color: #1C1917;
+  font-family:Arial;
+  display:flex;
+  min-height:100vh;
+  min-height:100dvh;
+}
+
+.main {
+  width:min(100% - 32px, 480px);
+  max-width:480px;
+  padding:20px;
+  margin:auto;
+}
+
+.header {
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  flex-direction:column;
+  gap:10px;
+}
+
+.profile-picture {
+  width:clamp(100px,12vw,140px);
+  aspect-ratio:1/1;
+  border-radius:50%;
+  object-fit:cover;
+  border:2px solid #1C1917;
+}
+
+.name {
+  font-weight:bold;
+  font-family:Georgia, serif;
+  font-size:clamp(26px,3vw,36px);
+}
+
+.short-bio {
+  font-size:clamp(17px,2vw,21px);
+  line-height:1.7;
+  text-align:center;
+  margin-bottom:20px;
+  font-weight:500;
+}
+
+.btn-container {
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  flex-direction:column;
+  gap:16px;
+  width:100%;
+}
+
+.button {
+  background-color:#1C1917;
+  padding:12px 20px;
+  border-radius:50px;
+  color: #FAF7F2;
+  text-decoration:none;
+  font-weight:bold;
+  width:100%;
+  max-width:360px;
+  text-align:center;
+  transition:background-color 0.3s ease;
+}
+
+.button:hover {
+  background-color:#704B35;
+}
+
+.button:focus-visible {
+  outline: 3px solid #704B35;
+  outline-offset: 4px;
+}
